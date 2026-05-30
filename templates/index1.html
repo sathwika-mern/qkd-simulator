@@ -1,0 +1,79 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E91 Quantum Key Distribution</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1> E91 Quantum Key Distribution</h1>
+            <p class="subtitle">Bell's Theorem & Entanglement-Based Security</p>
+        </header>
+
+        <div class="info-box">
+            <h3>About E91 Protocol</h3>
+            <ul>
+                <li><strong>Bell's Inequality:</strong> CHSH parameter S > 2 indicates secure entanglement</li>
+                <li><strong>Entanglement:</strong> Uses quantum entangled particles for key generation</li>
+                <li><strong>Security:</strong> Eavesdropping disrupts entanglement and can be detected</li>
+                <li><strong>Measurements:</strong> Alice and Bob measure in randomly chosen bases (X, Y, Z)</li>
+            </ul>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="numPairs">Number of Entangled Pairs:</label>
+                <input type="number" id="numPairs" value="100" min="10" max="1000" step="10">
+            </div>
+            <div class="button-group">
+                <button id="generateBtn" class="btn btn-primary">Generate Key</button>
+                <button id="eavesdropBtn" class="btn btn-danger">Simulate Eavesdropping</button>
+                <button id="clearBtn" class="btn btn-secondary">Clear Results</button>
+            </div>
+        </div>
+
+        <div id="status" class="status-box"></div>
+
+        <div class="results-container">
+            <div id="bellTest" class="result-card">
+                <h3> Bell Test Results</h3>
+                <div id="bellContent">
+                    <p class="info-text">Click "Generate Key" to run the protocol</p>
+                </div>
+            </div>
+
+            <div id="keyDisplay" class="result-card">
+                <h3>Generated Key</h3>
+                <div id="keyContent">
+                    <p class="info-text">Key will appear here after generation</p>
+                </div>
+            </div>
+
+            <div id="securityStatus" class="result-card">
+                <h3>Security Analysis</h3>
+                <div id="securityContent">
+                    <p class="info-text">Security status will be displayed here</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="quantumVisual" class="visualization">
+            <h3> Quantum State Visualization</h3>
+            <div id="visualizationContent">
+                <p class="info-text">Visualization will appear during key generation</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>E91 Quantum Key Distribution using Bell's Theorem | Made with Qiskit</p>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='script1.js') }}"></script>
+</body>
+</html>
+
+
